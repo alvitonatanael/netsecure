@@ -1,0 +1,39 @@
+/* Background Poligonal Biru Lembut sesuai Prototype */
+body {
+  background-color: #F4F9FF;
+  background-image: 
+    linear-gradient(135deg, rgba(224, 240, 255, 0.75) 0%, rgba(255, 255, 255, 0.4) 50%, rgba(214, 234, 255, 0.75) 100%),
+    repeating-linear-gradient(60deg, rgba(0, 132, 255, 0.03) 0px, rgba(0, 132, 255, 0.03) 1px, transparent 1px, transparent 120px),
+    repeating-linear-gradient(-60deg, rgba(0, 132, 255, 0.03) 0px, rgba(0, 132, 255, 0.03) 1px, transparent 1px, transparent 120px);
+  background-attachment: fixed;
+  color: #071938;
+}
+
+/* Kartu Putih dengan Soft Blue Inner Glow */
+.proto-card {
+  background: radial-gradient(circle at center, rgba(224, 242, 254, 0.65) 0%, #FFFFFF 72%);
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 12px 35px -10px rgba(7, 25, 56, 0.06);
+  transition: all 0.25s ease;
+}
+
+.proto-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -12px rgba(0, 132, 255, 0.14);
+  border-color: #BAE6FD;
+}
+
+/* Pill Navigation Button */
+.nav-pill {
+  border: 1px solid #94A3B8;
+  color: #071938;
+  transition: all 0.2s ease;
+}
+
+.nav-pill:hover,
+.nav-pill.active {
+  border-color: #0084FF;
+  color: #0084FF;
+  background-color: #F0F8FF;
+  box-shadow: 0 0 0 1px #0084FF;
+}

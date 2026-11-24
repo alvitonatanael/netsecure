@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — NetSecure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'], mono: ['"Space Mono"', 'monospace'] },
+          colors: { navy: '#071938', electric: '#0084FF', electricDark: '#0066CC', softBlue: '#EBF5FF' }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="antialiased flex flex-col min-h-screen">
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b-2 border-electric">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <svg viewBox="0 0 64 64" class="w-11 h-11 drop-shadow-sm" fill="none">
+          <path d="M32 4L8 14V30C8 46.5 18.2 58.6 32 62C45.8 58.6 56 46.5 56 30V14L32 4Z" fill="url(#shieldGrad)" stroke="#071938" stroke-width="2.5"/>
+          <path d="M22 42V22L42 42V22" stroke="white" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="22" cy="22" r="3" fill="#38BDF8"/>
+          <circle cx="42" cy="42" r="3" fill="#38BDF8"/>
+          <defs>
+            <linearGradient id="shieldGrad" x1="8" y1="4" x2="56" y2="62" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#0084FF"/>
+              <stop offset="1" stop-color="#071938"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div>
+          <span class="block text-2xl font-extrabold tracking-tight text-navy leading-none">NetSecure</span>
+          <span class="block text-[10px] font-medium text-slate-500 tracking-wide mt-0.5">NetWall • NetTrace • NetAV</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-3">
+        <a href="index.html" class="nav-pill px-5 py-1.5 rounded-full text-sm font-semibold">Home</a>
+        <a href="about.html" class="nav-pill active px-5 py-1.5 rounded-full text-sm font-semibold">About</a>
+        <a href="product.html" class="nav-pill px-5 py-1.5 rounded-full text-sm font-semibold">Product</a>
+        <a href="pricing.html" class="nav-pill px-5 py-1.5 rounded-full text-sm font-semibold">Pricing</a>
+        <a href="faqs.html" class="nav-pill px-5 py-1.5 rounded-full text-sm font-semibold">FAQs</a>
+        <a href="contact.html" class="nav-pill px-5 py-1.5 rounded-full text-sm font-semibold">Contact</a>
+        <a href="catalogue.html" class="nav-pill px-5 py-1.5 rounded-full text-sm font-semibold">E-Catalogue</a>
+      </nav>
+
+      <div class="hidden sm:flex items-center gap-2.5">
+        <button onclick="openModal('login')" class="bg-electric hover:bg-electricDark text-white text-sm font-semibold px-5 py-2 rounded-full transition">Login</button>
+        <button onclick="openModal('register')" class="bg-electric hover:bg-electricDark text-white text-sm font-semibold px-5 py-2 rounded-full transition">Register</button>
+      </div>
+
+      <button id="mobileMenuBtn" class="md:hidden p-2 rounded-lg text-navy hover:bg-slate-100">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-2">
+      <a href="index.html" class="block px-4 py-2 rounded-lg text-sm font-semibold text-navy hover:bg-softBlue">Home</a>
+      <a href="product.html" class="block px-4 py-2 rounded-lg text-sm font-semibold text-navy hover:bg-softBlue">Product</a>
+      <a href="about.html" class="block px-4 py-2 rounded-lg text-sm font-bold text-electric bg-softBlue">About</a>
+      <a href="pricing.html" class="block px-4 py-2 rounded-lg text-sm font-semibold text-navy hover:bg-softBlue">Pricing</a>
+      <a href="faqs.html" class="block px-4 py-2 rounded-lg text-sm font-semibold text-navy hover:bg-softBlue">FAQs</a>
+      <a href="contact.html" class="block px-4 py-2 rounded-lg text-sm font-semibold text-navy hover:bg-softBlue">Contact</a>
+      <a href="catalogue.html" class="block px-4 py-2 rounded-lg text-sm font-semibold text-navy hover:bg-softBlue">E-Catalogue</a>
+    </div>
+  </header>
+
+  <!-- ABOUT CONTENT -->
+  <main class="flex-grow py-16 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-5xl mx-auto">
+      <!-- About Us Card -->
+      <div class="proto-card rounded-[28px] p-8 sm:p-14 text-center mb-10">
+        <h1 class="font-mono text-3xl sm:text-4xl font-bold text-navy mb-6">About Us</h1>
+        <div class="max-w-3xl mx-auto space-y-4 text-slate-700 text-base sm:text-lg leading-relaxed">
+          <p>
+            <strong>NetSecure Technologies Pte. Ltd.</strong> didirikan pada tahun <strong>2022</strong> dengan kantor pusat di <strong>Marina Bay Financial Centre, Tower 1, 8 Marina Boulevard, Singapore</strong>, dengan tujuan utama menghadirkan solusi keamanan siber yang tangguh dengan performa cepat dan mudah diinstalasi.
+          </p>
+          <p>
+            Melalui ekosistem perlindungan <strong>NetWall</strong>, <strong>NetTrace</strong>, dan <strong>NetAV</strong>, NetSecure menghadirkan pertahanan siber yang ringan, instan, serta mampu memulihkan sistem secara otomatis dalam hitungan detik saat ancaman terjadi.
+          </p>
+        </div>
+      </div>
+
+      <!-- Our Mission & Our Vision -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+        <div class="proto-card rounded-[24px] p-8 text-center flex flex-col justify-center">
+          <h2 class="font-mono text-2xl font-bold text-navy mb-4">Our Mission</h2>
+          <p class="text-slate-600 leading-relaxed">
+            Menghadirkan teknologi pertahanan siber berlapis dengan performa cepat, mudah diinstalasi, serta dapat memulihkan sistem secara otomatis dalam hitungan detik jika ada ancaman baru yang berhasil menembus perlindungan.
+          </p>
+        </div>
+        <div class="proto-card rounded-[24px] p-8 text-center flex flex-col justify-center">
+          <h2 class="font-mono text-2xl font-bold text-navy mb-4">Our Vision</h2>
+          <p class="text-slate-600 leading-relaxed">
+            Menjadi standar utama ekosistem keamanan digital yang tangguh.
+          </p>
+        </div>
+      </div>
+
+      <!-- Core Values -->
+      <div class="text-center mb-10">
+        <h2 class="font-mono text-3xl font-bold text-navy">Core Values</h2>
+        <p class="text-slate-600 mt-2">Prinsip utama yang mendasari setiap perlindungan NetSecure</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-3xl border border-slate-200 p-8 text-center shadow-sm">
+          <div class="w-14 h-14 mx-auto mb-5 rounded-2xl border-2 border-electric flex items-center justify-center text-electric">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <rect x="7" y="7" width="10" height="10" rx="2"/>
+              <path d="M9 4v3M15 4v3M9 17v3M15 17v3M4 9h3M4 15h3M17 9h3M17 15h3"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-extrabold text-navy mb-3">Innovative</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Menghadirkan teknologi pertahanan siber canggih yang ringan, cepat, dan selalu relevan dengan pola ancaman terbaru.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl border border-slate-200 p-8 text-center shadow-sm">
+          <div class="w-14 h-14 mx-auto mb-5 rounded-2xl border-2 border-electric flex items-center justify-center text-electric">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M12 3l7 3v6c0 5-3.5 8.5-7 9.5-3.5-1-7-4.5-7-9.5V6l7-3z"/>
+              <path d="M9 12l2 2 4-4"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-extrabold text-navy mb-3">Reliable</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Sistem perlindungan yang dapat diandalkan untuk menjaga data sensitif serta melakukan pemulihan otomatis saat insiden terjadi.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl border border-slate-200 p-8 text-center shadow-sm">
+          <div class="w-14 h-14 mx-auto mb-5 rounded-2xl border-2 border-electric flex items-center justify-center text-electric">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <rect x="5" y="11" width="14" height="10" rx="2"/>
+              <path d="M8 11V7a4 4 0 018 0v4"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-extrabold text-navy mb-3">Protective</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Pertahanan berlapis yang siap melindungi gadget dari ancaman digital, mencegah kebocoran data, dan menjaga keamanan jaringan.
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-white border-t border-slate-200 py-8 px-4 text-center text-sm text-slate-500">
+    <p class="font-semibold text-navy">NetSecure Technologies Pte. Ltd. - Singapore</p>
+    <p class="mt-1">&copy; 2026 NetSecure. All rights reserved.</p>
+  </footer>
+
+  <!-- MODAL -->
+  <div id="appModal" class="hidden fixed inset-0 z-50 bg-navy/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-8 relative shadow-2xl">
+      <button onclick="closeModal()" class="absolute top-5 right-5 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-600 font-bold">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
