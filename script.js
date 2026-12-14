@@ -45,30 +45,30 @@ function setBilling(type) {
 // Data Detail Produk untuk Modal
 const productDetails = {
   netwall: {
-    title: 'NetWall: Next-Gen Smart Firewall',
+    title: 'NetWall: Firewall Cerdas Modern',
     desc: 'Menyaring lalu lintas jaringan masuk dan keluar secara instan tanpa menurunkan kecepatan internet.',
     points: [
-      'Inspeksi paket data tanpa lag atau latency',
-      'Aturan keamanan otomatis (plug-and-protect) tanpa perlu setting manual rumit',
-      'Auto-mitigasi serangan DDoS & pemblokiran IP berbahaya secara real-time'
+      'Pemeriksaan paket data tanpa lag atau latensi',
+      'Pengamanan otomatis tanpa perlu konfigurasi manual yang rumit',
+      'Mitigasi serangan DDoS & pemblokiran IP berbahaya secara real-time'
     ]
   },
   nettrace: {
     title: 'NetTrace: Network Traffic Monitoring',
     desc: 'Visibilitas penuh atas setiap paket data yang bergerak di jaringan Anda dalam satu tampilan visual.',
     points: [
-      'Pemetaan topologi jaringan dan perangkat terhubung secara otomatis',
-      'Deteksi anomali di dalam jaringan untuk mencegah pencurian data',
+      'Pemetaan topologi jaringan dan perangkat yang terhubung secara otomatis',
+      'Deteksi anomali di dalam jaringan untuk mencegah serangan siber',
       'Terintegrasi langsung dengan NetWall dan NetAV untuk isolasi otomatis'
     ]
   },
   netav: {
-    title: 'NetAV: Lightweight Autonomous Antivirus',
-    desc: 'Perlindungan perangkat super ringan dengan kemampuan pemulihan file otomatis dari ransomware.',
+    title: 'NetAV: Antivirus Otomatis yang Ringan',
+    desc: 'Perlindungan perangkat dengan performa ringan dengan kemampuan pemulihan file otomatis dari ransomware.',
     points: [
-      'Konsumsi memori di bawah 1%, tidak membuat laptop/PC panas atau lemot',
-      'Instalasi massal ke banyak perangkat hanya lewat satu tautan',
-      'Auto Ransomware Rollback: mengembalikan file terenkripsi dalam hitungan detik'
+      'Penggunaan memori di bawah 1%, tidak membuat laptop/PC panas atau lemot',
+      'Instalasi mudah ke banyak perangkat',
+      'Memulihkan file dari virus atau ransomware secara otomatis dalam hitungan detik'
     ]
   }
 };
